@@ -1,3 +1,6 @@
+
+streamlit
+
 # utilities 
 pandas 
 numpy 
@@ -8,7 +11,7 @@ dlib-bin
 
 git+https://github.com/ageitgey/face_recognition_models
 
-setuptools
+setuptools == 80.9.0
 
 # database 
 supabase
@@ -17,4 +20,9 @@ bcrypt
 segno
 pillow 
 
-streamlit
+
+
+
+# voice recognition 
+librosa 
+resemblyzer

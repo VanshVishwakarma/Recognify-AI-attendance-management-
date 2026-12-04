@@ -119,7 +119,6 @@ def basic_style():
         
 
 
-
         /* Hide top bar of streamlit */
         .block-container {
             padding-top: 0rem;
@@ -127,6 +126,52 @@ def basic_style():
         #MainMenu, footer, header {
             visibility: hidden;
         }
+
+
+            /* Input box background */
+    div[data-testid="stTextInputRootElement"] {
+        background-color: #F7F7F7 !important;
+    }
+
+    /* Typed text */
+    input[data-testid="stTextInputField"] {
+        color: #2F2F2F !important;
+        -webkit-text-fill-color: #2F2F2F !important;
+    }
+
+    /* Placeholder */
+    input[data-testid="stTextInputField"]::placeholder {
+        color: #777777 !important;
+        -webkit-text-fill-color: #777777 !important;
+        opacity: 1 !important;
+    }
+
+    /* Eye icon */
+    span[data-testid="stIconMaterial"] {
+        color: #3A3A3A !important;
+    }
+
+    
+        /* Text above input box */
+    [data-testid="stTextInput"] [data-testid="stMarkdownContainer"] p {
+        color: #3A3A3A !important;
+    }
+
+    /* Change st.divider() to grey */
+    hr {
+        border: none !important;
+        border-top: 2px solid #CCCCCC!important;
+        background-color: #CCCCCC !important;
+        opacity: 1 !important;
+    }
+
+
+
+
+
+
+    
+}
 
 
         </style>

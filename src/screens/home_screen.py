@@ -34,7 +34,7 @@ def home_screen():
                 key="student_btn",
                 use_container_width=True
             ):
-                st.session_state["login-type"] = "student"
+                st.session_state["login_type"] = "student"
                 st.rerun()
 
 
@@ -59,7 +59,7 @@ def home_screen():
                 key="teacher_btn",
                 use_container_width=True
             ):
-                st.session_state["login-type"] = "teacher"
+                st.session_state["login_type"] = "teacher"
                 st.rerun()
 
     footer() 
