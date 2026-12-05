@@ -221,7 +221,7 @@ def teacher_tab_take_attendance() :
                                 "timestamp": current_timestamp, 
                                 "is_present" : bool(is_present)
                             })
-                    attendance_result_dialog(pd.DataFrame(results), attendance_to_log) 
+                        attendance_result_dialog(pd.DataFrame(results), attendance_to_log) 
 
         with c3 :
             if st.button("Use Voice Attendance", type = "primary" , width = "stretch", icon = ":material/mic:") : 
@@ -391,7 +391,7 @@ def teacher_screen_login() :
                 time.sleep(1)
                 st.rerun()
             else :
-                st.error("Invalid username or password")
+                st.error("Invalid username or password or you are not registered!")
     with btnc2:
         if st.button("Register" ,type = "primary", icon = ":material/passkey:", width = "stretch"):
             st.session_state.teacher_login_type = "register"
