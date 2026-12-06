@@ -4,7 +4,7 @@ from src.database.config import supabase
 
 import time 
 
-@st.dialog(" ", key="auto_enroll_dialog")
+@st.dialog("Quick Enrollment")
 def auto_enroll_dialog(subject_code):
 
     st.markdown("""
