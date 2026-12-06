@@ -4,48 +4,89 @@ from src.database.config import supabase
 
 import time 
 
+# @st.dialog("Quick Enrollment")
+# def auto_enroll_dialog(subject_code):
+
+#     st.markdown("""
+#         <style>
+#         div[data-testid="stDialog"] button[aria-label="Close"] {
+#             color: #000000 !important;
+#             background-color: transparent !important;
+#             opacity: 1 !important;
+#         }
+
+#         div[data-testid="stDialog"] button[aria-label="Close"] svg {
+#             color: #000000 !important;
+#             stroke: #000000 !important;
+#             fill: #000000 !important;
+#         }
+#         </style>
+#         """, unsafe_allow_html=True)
+
+#     st.markdown("""
+#         <style>
+#         div[data-testid="stDialog"] > div {
+#             background-color: #FFFFFF !important;
+#         }
+#         </style>
+#     """, unsafe_allow_html=True)
+
+
+#     st.markdown(
+#     """
+#     <p style="
+#         font-family: 'Bungee', sans-serif;
+#         font-size: 30px;
+#         color: #3A3A3A;
+#         font-weight: 500;
+#         margin-bottom : 10px;
+#     ">
+#         Quick Enrollment 
+#     </p>
+#     """,
+#     unsafe_allow_html=True
+#     )
+
 @st.dialog("Quick Enrollment")
 def auto_enroll_dialog(subject_code):
 
     st.markdown("""
-        <style>
-        div[data-testid="stDialog"] button[aria-label="Close"] {
-            color: #000000 !important;
-            background-color: transparent !important;
-            opacity: 1 !important;
-        }
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bungee&family=Poppins:wght@400;500;600;700&display=swap');
 
-        div[data-testid="stDialog"] button[aria-label="Close"] svg {
-            color: #000000 !important;
-            stroke: #000000 !important;
-            fill: #000000 !important;
-        }
-        </style>
-        """, unsafe_allow_html=True)
+    /* Dialog background */
+    div[data-testid="stDialog"] > div {
+        background-color: #FFFFFF !important;
+    }
 
-    st.markdown("""
-        <style>
-        div[data-testid="stDialog"] > div {
-            background-color: #FFFFFF !important;
-        }
-        </style>
+    /* Actual Streamlit dialog title */
+    div[data-testid="stDialog"] h2 {
+        font-family: 'Bungee', sans-serif !important;
+        color: #3A3A3A !important;
+        font-size: 30px !important;
+        font-weight: 500 !important;
+    }
+
+    /* Dialog content */
+    div[data-testid="stDialog"] p {
+        font-family: 'Poppins', sans-serif !important;
+    }
+
+    /* Close icon */
+    div[data-testid="stDialog"] button[aria-label="Close"] {
+        color: #000000 !important;
+        background-color: transparent !important;
+        opacity: 1 !important;
+    }
+
+    div[data-testid="stDialog"] button[aria-label="Close"] svg {
+        stroke: #000000 !important;
+    }
+
+    </style>
     """, unsafe_allow_html=True)
 
 
-    st.markdown(
-    """
-    <p style="
-        font-family: 'Bungee', sans-serif;
-        font-size: 30px;
-        color: #3A3A3A;
-        font-weight: 500;
-        margin-bottom : 10px;
-    ">
-        Quick Enrollment 
-    </p>
-    """,
-    unsafe_allow_html=True
-    )
 
 
     student_id = st.session_state.student_data["student_id"]
