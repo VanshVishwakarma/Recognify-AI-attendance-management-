@@ -23,11 +23,7 @@ def student_dashboard() :
     student_dashboard_header()
     student_data = st.session_state.student_data
     student_id = student_data["student_id"]
-    subject_code = st.query_params.get("join-code")
 
-    if subject_code:
-        auto_enroll_dialog(subject_code)
-        return
 
 
     st.markdown(
