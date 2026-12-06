@@ -11,6 +11,7 @@ from src.database.db import get_all_students, create_student ,get_student_subjec
 import time 
 
 from src.components.dialog_enroll import enroll_dialog
+from src.components.dialog_auto_enroll import auto_enroll_dialog
 from src.components.subject_card import subject_card
 
 
@@ -22,6 +23,13 @@ def student_dashboard() :
     student_dashboard_header()
     student_data = st.session_state.student_data
     student_id = student_data["student_id"]
+    subject_code = st.query_params.get("join-code")
+
+    if subject_code:
+        auto_enroll_dialog(subject_code)
+        return
+
+
     st.markdown(
         f"""
         <p style="

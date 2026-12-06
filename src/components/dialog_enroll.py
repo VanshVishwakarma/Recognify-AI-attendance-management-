@@ -4,7 +4,7 @@ from src.database.config import supabase
 import time 
 
 
-@st.dialog("Create New Subject")
+@st.dialog("Enroll in subject")
 def enroll_dialog() :
     st.write("Enter the subject code provided by your teacher to enroll")
     join_code = st.text_input("Subject Code", placeholder= "e.g. CS101")
